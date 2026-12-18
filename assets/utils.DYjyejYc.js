@@ -1,0 +1,1 @@
+import"./index-B7szvWXU.js";function r(r){return Array.isArray(r)?r:Array.isArray(null==r?void 0:r.data)?r.data:Array.isArray(null==r?void 0:r.items)?r.items:Array.isArray(null==r?void 0:r.results)?r.results:[]}export{r as g};
